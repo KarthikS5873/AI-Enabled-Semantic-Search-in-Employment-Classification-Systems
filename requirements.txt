@@ -1,0 +1,10 @@
+streamlit
+langchain
+langchain-community
+faiss-cpu
+sentence-transformers
+google-generativeai
+torch
+huggingface_hub
+fastapi==0.115.0
+uvicorn==0.30.6
